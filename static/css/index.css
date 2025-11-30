@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* 使用本地背景图 */
+    /* background: url('static/images/1.jpg') no-repeat center center fixed; */
+    /* background: url('static/images/3.jpg') no-repeat center center fixed; */
+    /* background: url('static/images/4.v1') no-repeat center center fixed; */
+    /* background: url('static/images/5.v1') no-repeat center center fixed; */
+    /* background: url('static/images/6.png!w1024_new_small_1') no-repeat center center fixed; */
+    /* background: url('static/images/7.png') no-repeat center center fixed; */
+
+    background-size: cover;
+}
+
+.container {
+    display: flex;
+    width: 90%;
+    max-width: 1400px;
+    height: 85vh;
+    border-radius: 20px;
+    overflow: hidden;
+    backdrop-filter: blur(25px); /* 增强模糊效果 */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.intro-section {
+    flex: 0 0 70%;
+    padding: 140px 40px 60px; /* 上边距大一些，让内容整体下移，但标题仍靠上 */
+    display: flex;
+    flex-direction: column;
+    background: rgba(0, 0, 0, 0.25); /* 稍微加深透明度，提升对比度 */
+}
+
+.intro-section h1 {
+    font-size: 2.8rem; /* 加大字体 */
+    font-weight: 700;
+    text-align: center;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5); /* 增强阴影效果 */
+    margin-bottom: 30px; /* 增加标题与介绍之间的间距 */
+}
+
+.carousel-content {
+    font-size: 1.3rem; /* 稍微增大字体 */
+    line-height: 1.8;
+    max-width: 740px;
+    margin: 0 auto; /* 水平居中 */
+    opacity: 1;
+    transition: opacity 0.6s ease-in-out; /* 更平滑的过渡 */
+}
+
+/* 右侧按钮区 */
+.action-section {
+    flex: 0 0 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    gap: 24px;
+}
+
+.action-btn {
+    width: 85%;
+    padding: 18px 26px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #2c3e50;
+    background: rgba(255, 255, 255, 0.95); /* 提高背景透明度 */
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18); /* 增强阴影 */
+    text-align: center;
+}
+
+.action-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.22); /* 更深的阴影 */
+    background: rgba(255, 255, 255, 0.98);
+}
+
+@media (max-width: 900px) {
+    .container {
+    flex-direction: column;
+    height: auto;
+    }
+    .intro-section {
+    padding: 120px 20px 40px; /* 移动端适当调整上下内边距 */
+    }
+    .intro-section h1 {
+    font-size: 2.4rem;
+    }
+    .action-section {
+    padding: 20px;
+    }
+}

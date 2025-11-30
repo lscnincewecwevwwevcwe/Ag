@@ -1,0 +1,38 @@
+<!-- templates/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>乙烯环氧化催化剂知识图谱</title>
+
+    <link rel="stylesheet" href="/static/css/shared-sidebar.css">
+    <link rel="stylesheet" href="/static/css/search.css">
+</head>
+<body>
+    <!-- 左侧历史记录 -->
+    <div id="history-panel">
+        <button id="back-home" onclick="window.location.href='/'">
+            🏠 返回主页
+        </button>
+        <h3>🔍 搜索历史</h3>
+        <div id="history-list"></div>
+        <button id="clear-history" onclick="clearHistory()">清空历史</button>
+    </div>
+
+    <!-- 主内容区 -->
+    <div id="main-content">
+        <div id="search-box">
+            <h2>🔬 乙烯环氧化催化剂知识图谱</h2>
+            <input type="text" id="query" placeholder="输入实体名称，例如：Ag、选择性、Cs..." />
+            <button onclick="search()">搜索</button>
+            <button onclick="loadFullGraph()">显示全图</button>
+            <!-- ✅ 修改：将 class="hint" 改为 id="hint" 以便 JS 控制 -->
+            <p id="hint" class="hint"></p>
+        </div>
+        <div id="graph"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <script src="/static/js/search.js"></script>
+</body>
+</html>
